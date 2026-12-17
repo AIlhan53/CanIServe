@@ -26,6 +26,10 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 
+src/main/resources/keystore.p12
+src/main/resources/localhost.pem
+src/main/resources/localhost-key.pem
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
