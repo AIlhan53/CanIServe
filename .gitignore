@@ -29,6 +29,16 @@ out/
 src/main/resources/keystore.p12
 src/main/resources/localhost.pem
 src/main/resources/localhost-key.pem
+src/main/resources/application.properties
+
+
+
+docker-compose.yml
+docker-compose-mailhog.yml
+
+
+# Environment #
+environment.env
 
 ### NetBeans ###
 /nbproject/private/
