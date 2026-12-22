@@ -38,7 +38,7 @@ docker-compose-mailhog.yml
 
 
 # Environment #
-environment.env
+.env
 
 ### NetBeans ###
 /nbproject/private/
