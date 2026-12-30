@@ -11,7 +11,7 @@ import java.util.List;
  * Entity representing a user role.
  *
  * <p>Wraps a {@link RoleType} (member, responsible, or admin) and tracks
- * every {@link Users} currently assigned to it.</p>
+ * every {@link User} currently assigned to it.</p>
  */
 @Entity
 @NoArgsConstructor
@@ -20,10 +20,11 @@ import java.util.List;
 @Table(name = "roles")
 @EqualsAndHashCode(onlyExplicitlyIncluded = true)
 @ToString(exclude = "users")
-public class Roles {
+public class Role {
     @Id
-    @GeneratedValue
-    private int id;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @EqualsAndHashCode.Include
+    private Integer id;
     @Enumerated(EnumType.STRING)
     private RoleType name;
 
@@ -32,5 +33,5 @@ public class Roles {
      */
     @OneToMany(mappedBy = "role")
     @JsonIgnore
-    private List<Users> users = new ArrayList<>();
+    private List<User> users = new ArrayList<>();
 }
